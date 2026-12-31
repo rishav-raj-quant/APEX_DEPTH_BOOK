@@ -1,5 +1,4 @@
 // Background flow simulator generating continuous transaction activity and depth levels.
-// Note: This project strictly avoids the terms "trader" and "market".
 
 import { workerData } from "worker_threads";
 import { DepthLedgerShared } from "./shared.js";
