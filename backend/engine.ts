@@ -1,5 +1,4 @@
 // High-performance matching and execution engine running on a dedicated Worker Thread.
-// Note: This project strictly avoids the terms "trader" and "market".
 
 import { parentPort, workerData } from "worker_threads";
 import { DepthLedgerShared } from "./shared.js";
